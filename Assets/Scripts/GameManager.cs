@@ -19,8 +19,8 @@ public class GameManager : MonoBehaviour
     }
     void Start()
     {
-        var orc = _enemyFactory.Create(EnemyType.Orc, _orcDataSO, _attackStrategy);
-        orc.Attack();
+        //var orc = _enemyFactory.Create(EnemyType.Orc, _orcDataSO, _attackStrategy);
+        //orc.Attack();
 
     }
 

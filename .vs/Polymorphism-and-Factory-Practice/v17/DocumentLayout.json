@@ -3,8 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BBDABF51-C5C8-CCF5-160D-73F81B7B31DC}|Assembly-CSharp-Editor.csproj|c:\\users\\ogun\\unityprojects\\polymorphism-and-factory-practice\\assets\\editor\\decoratertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBDABF51-C5C8-CCF5-160D-73F81B7B31DC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\decoratertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BBDABF51-C5C8-CCF5-160D-73F81B7B31DC}|Assembly-CSharp-Editor.csproj|c:\\users\\ogun\\unityprojects\\polymorphism-and-factory-practice\\assets\\editor\\bulletsystemtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDABF51-C5C8-CCF5-160D-73F81B7B31DC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\bulletsystemtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|c:\\users\\ogun\\unityprojects\\polymorphism-and-factory-practice\\assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\assets\\scripts\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\assets\\installers\\poolinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\installers\\poolinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\assets\\scripts\\turretcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turretcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\assets\\installers\\signalinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\installers\\signalinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\assets\\scripts\\gamesignal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AD828D-4A7F-3788-08FA-16DDC5E1B3F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamesignal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,15 +47,101 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DecoraterTests.cs",
-              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Editor\\DecoraterTests.cs",
-              "RelativeDocumentMoniker": "Assets\\Editor\\DecoraterTests.cs",
-              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Editor\\DecoraterTests.cs",
-              "RelativeToolTip": "Assets\\Editor\\DecoraterTests.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBwAAAAAAAAAAAAAAA==",
+              "Title": "BulletSystemTest.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Editor\\BulletSystemTest.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\BulletSystemTest.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Editor\\BulletSystemTest.cs",
+              "RelativeToolTip": "Assets\\Editor\\BulletSystemTest.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwEsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T15:52:11.979Z",
+              "WhenOpened": "2026-01-09T15:20:36.276Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScoreManager.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\ScoreManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ScoreManager.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\ScoreManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ScoreManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:07:09.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\Bullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bullet.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\Bullet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:59:09.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:53:21.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PoolInstaller.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Installers\\PoolInstaller.cs",
+              "RelativeDocumentMoniker": "Assets\\Installers\\PoolInstaller.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Installers\\PoolInstaller.cs",
+              "RelativeToolTip": "Assets\\Installers\\PoolInstaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:07:13.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TurretController.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\TurretController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TurretController.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\TurretController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TurretController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:03:17.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignalInstaller.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Installers\\SignalInstaller.cs",
+              "RelativeDocumentMoniker": "Assets\\Installers\\SignalInstaller.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Installers\\SignalInstaller.cs",
+              "RelativeToolTip": "Assets\\Installers\\SignalInstaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:57:23.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameSignal.cs",
+              "DocumentMoniker": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\GameSignal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameSignal.cs",
+              "ToolTip": "C:\\Users\\ogun\\UnityProjects\\Polymorphism-and-Factory-Practice\\Assets\\Scripts\\GameSignal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameSignal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:55:28.799Z"
             }
           ]
         }
